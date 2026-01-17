@@ -1,0 +1,30 @@
+
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Environment
+.env
+
+# Audio / Media
+*.mp3
+*.wav
+
+# Large apps / binaries
+Ollama.app/
+ollama.zip
+
+# Models & datasets
+models/
+ted_audio/
+ted_dataset_hf/
+perfect_dataset/
+
+# Logs & outputs
+*.json
+*.txt
+
